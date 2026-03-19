@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/26129324/README.md)
 # 🎮 Retro Sanctuary API
 
 API RESTful para gestionar una plataforma de coleccionistas de videojuegos retro. Permite registrar consolas y su catálogo de videojuegos con sistema de autenticación y autorización basado en roles.
